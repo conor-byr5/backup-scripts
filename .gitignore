@@ -1,0 +1,6 @@
+# backup-scripts (conor-byr5) local ignores
+*.tar.gz
+.env
+*.swo
+Thumbs.db
+.idea/
